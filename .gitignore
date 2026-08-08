@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+store/chroma/
+store/*.db
+store/understanding/*.json
+data/*.pdf
+data/*.xlsx
+data/*.xls
+data/*.csv
+.DS_Store
